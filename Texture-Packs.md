@@ -12,4 +12,4 @@ Templates can be adquired from the releases page since v -0.4:
   
 if you want to add yours to this list, dm [me](https://twitter.com/Iettucing) on twitter with a link to it
 Official Texture Packs:
-* [Ettuce](https://github.com/napstaa967/YetAnotherFactoryGame/files/8220766/Ettuce.s.Default.zip) ([Lettucing](https://twitter.com/Iettucing))
+* [Ettuce](https://github.com/napstaa967/YetAnotherFactoryGame/files/8220774/Ettuce.v-0.1.zip) ([Lettucing](https://twitter.com/Iettucing))
