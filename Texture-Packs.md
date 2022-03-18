@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 Texture packs can be made for the game, and you can apply them without replacing the pck file  
 a template is added on every update
 
@@ -6,8 +6,8 @@ Ever since version -0.6, support for texture packs was added
 
 ever since -0.4, a default texture zip was shipped with each release for people to change aspects
 
-## Using Texture Packs
-### Installing
+# Using Texture Packs
+## Installing
 Pre -0.4:
 1. open your YAFG folder (godot data one)
 2. make a new folder called "TexturePacks"
@@ -19,10 +19,10 @@ Post -0.4:
 ### List of texture packs
 * [Ettuce (for 2022.03.14)](https://github.com/napstaa967/YetAnotherFactoryGame/files/8250514/Ettuce.zip) ([Ettucing](https://twitter.com/ettucin))
 
-## Making Texture Packs
+# Making Texture Packs
 making texture packs is simple, since all you need to do is modify textures
 
-### Texture Overrides
+## Texture Overrides
 **This feature is not avaiable yet**
 this is still under development
 
