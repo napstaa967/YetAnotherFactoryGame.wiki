@@ -16,3 +16,13 @@ Post -0.4:
 
 ### List of texture packs
 * [Ettuce (for 2022.03.14)](https://github.com/napstaa967/YetAnotherFactoryGame/files/8250514/Ettuce.zip) ([Ettucing](https://twitter.com/ettucin))
+
+## Making Texture Packs
+making texture packs is simple, since all you need to do is modify textures
+
+### Texture Overrides
+**This feature is not avaiable yet**
+this is still under development
+
+Texture Overrides allow you to change the behavior of how textures behave (ex, rotate icons instead of using different textures)
+doccumentation will be added soon
