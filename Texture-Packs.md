@@ -12,6 +12,7 @@ Pre -0.4:
 1. open your YAFG folder (godot data one)
 2. make a new folder called "TexturePacks"
 3. drop the textures folder inside it
+
 Post -0.4:
 1. copy the texture pack's folder into the YAFG folder
 2. load the folder from the game (load the folder where the textures folder is inside of, not the textures folder)
