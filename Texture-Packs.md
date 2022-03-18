@@ -14,5 +14,5 @@ Post -0.4:
 1. copy the texture pack's folder into the YAFG folder
 2. load the folder from the game (load the folder where the textures folder is inside of, not the textures folder)
 
-### List of texture packs:
+### List of texture packs
 * [Ettuce (for 2022.03.14)](https://github.com/napstaa967/YetAnotherFactoryGame/files/8250514/Ettuce.zip) ([Ettucing](https://twitter.com/ettucin))
