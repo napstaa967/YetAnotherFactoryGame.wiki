@@ -1,15 +1,18 @@
 Texture packs can be made for the game, and you can apply them without replacing the pck file  
 a template is added on every update
 
-  
-go to where godot saves files
-then drop your texture pack there
-  
-this wiki page is a list of textures packs you can use  
-Templates can be adquired from the releases page since v -0.4:  
-  
-  
-if you want to add yours to this list, dm [me](https://twitter.com/Iettucing) on twitter with a link to it  
+Ever since version -0.6, support for texture packs was added
 
-Official Texture Packs (Made by Dev and others):
+ever since -0.4, a default texture zip was shipped with each release for people to change aspects
+
+### Installing
+Pre -0.4:
+1. open your YAFG folder (godot data one)
+2. make a new folder called "TexturePacks"
+3. drop the textures folder inside it
+Post -0.4:
+1. copy the texture pack's folder into the YAFG folder
+2. load the folder from the game (load the folder where the textures folder is inside of, not the textures folder)
+
+### List of texture packs:
 * [Ettuce (for 2022.03.14)](https://github.com/napstaa967/YetAnotherFactoryGame/files/8250514/Ettuce.zip) ([Ettucing](https://twitter.com/ettucin))
