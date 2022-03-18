@@ -1,3 +1,4 @@
+## Introduction
 Texture packs can be made for the game, and you can apply them without replacing the pck file  
 a template is added on every update
 
@@ -5,6 +6,7 @@ Ever since version -0.6, support for texture packs was added
 
 ever since -0.4, a default texture zip was shipped with each release for people to change aspects
 
+## Using Texture Packs
 ### Installing
 Pre -0.4:
 1. open your YAFG folder (godot data one)
