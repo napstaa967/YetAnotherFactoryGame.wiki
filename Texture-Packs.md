@@ -24,8 +24,51 @@ Post -0.4:
 making texture packs is simple, since all you need to do is modify textures
 
 ## Texture Overrides
-**This feature is not avaiable yet**
-this is still under development
+**This feature is not avaiable yet!**
+
+this is still under development, plan is to release in v 0.1.0
 
 Texture Overrides allow you to change the behavior of how textures behave (ex, rotate icons instead of using different textures)
-doccumentation will be added soon
+
+overrides are loaded in order
+
+### Adding Overrides
+
+#### Defaults
+
+these overrides are the set default values, if a value isn't added in the overrides, it'll use these
+
+| Override                  | Description                                                                                                  | Type   | Default                     |
+|---------------------------|--------------------------------------------------------------------------------------------------------------|--------|-----------------------------|
+| default_texture           | Sets the path for the default texture                                                                        | String | "textures/misc/missing.png" |
+| default_texture_rotation  | Sets the default rotation in degrees for the override                                                        | Number | 0                           |
+| default_texture_direction | Sets the default direction for the used base texture, if set, the texture will auto rotate, ignores rotation | String | "none"                      |
+
+#### Overrides
+
+custom overrides can be added for custom conveyors
+
+the normal overrides are the following:
+
+| Name       | Description                                            |
+|------------|--------------------------------------------------------|
+| all        | Overrides properties without conditions                |
+| leftright  | Overrides properties if the direction is left or right |
+| updown     | Overrides properties if the direction is up or down    |
+| left       | Overrides properties if the direction is left          |
+| right      | Overrides properties if the direction is right         |
+| up         | Overrides properties if the direction is up            |
+| down       | Overrides properties if the direction is down          |
+
+#### Override Options
+
+these are specific overrides that will replace the defalt values
+
+| Override | Description                                                                                   | Type    | Default           |
+|----------|-----------------------------------------------------------------------------------------------|---------|-------------------|
+| enable   | Turns on or off the override, False if override isn't added, true if added                    | Boolean | True              |
+| rotation | Sets the default rotation in degrees for the override, ifset, the default will be overwritten | Number  | Default Set Value |
+| flipx    | Sets if the X axis of the texture should be flipped                                           | Boolean | False             |
+| flipy    | Sets if the Y axis of the texture should be flipped                                           | Boolean | False             |
+| path     | Sets the path for the specific texture                                                        | String  | Default Set Value |
+
