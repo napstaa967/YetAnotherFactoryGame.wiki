@@ -142,4 +142,5 @@ these are override options that can be used in arrow overrides for progress bars
 | flipy                  | Sets if the Y axis of the texture should be flipped                                           | Boolean | False             |
 | texture_progress_empty | Sets the path for the texture used for empty progress                                         | String  | Default Set Value |
 | texture_progress_full  | Sets the path for the texture used for full progress                                          | String  | Default Set Value |
-| use_default_icon       | Sets the icon to use the overrides texture                                                    | Boolean | False             |
+| use_default_icon       | Sets the arrow to use the overrides texture                                                   | Boolean | False             |
+| use_default_rot        | Sets the arrow to use the overrides rotation                                                  | Boolean | False             |
