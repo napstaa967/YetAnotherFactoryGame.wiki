@@ -48,7 +48,10 @@ these overrides are the set default values, if a value isn't added in the overri
 
 custom overrides can be added for custom conveyors
 
-the normal overrides are the following:
+##### Normal Overrides
+
+overrides used for a normal instance
+use "overrides: {}"
 
 | Name       | Description                                            |
 |------------|--------------------------------------------------------|
@@ -59,6 +62,25 @@ the normal overrides are the following:
 | right      | Overrides properties if the direction is right         |
 | up         | Overrides properties if the direction is up            |
 | down       | Overrides properties if the direction is down          |
+
+##### Icon Overrides
+
+overrides used for a normal instance
+use "icon_overrides: {}"
+
+| Setting         | Description                                            |
+|-----------------|--------------------------------------------------------|
+| use_normal_tex  | Sets if the normal texture should be used instead      |
+
+| Name            | Description                                            |
+|-----------------|--------------------------------------------------------|
+| all             | Overrides properties without conditions                |
+| leftright       | Overrides properties if the direction is left or right |
+| updown          | Overrides properties if the direction is up or down    |
+| left            | Overrides properties if the direction is left          |
+| right           | Overrides properties if the direction is right         |
+| up              | Overrides properties if the direction is up            |
+| down            | Overrides properties if the direction is down          |
 
 #### Override Options
 
