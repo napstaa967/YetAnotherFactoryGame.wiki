@@ -86,6 +86,10 @@ use "icon_overrides: {}"
 
 these are specific overrides that will replace the defalt values
 
+##### Normal Overrides
+
+these are override options that can be used in normal overrides
+
 | Override | Description                                                                                   | Type    | Default           |
 |----------|-----------------------------------------------------------------------------------------------|---------|-------------------|
 | enable   | Turns on or off the override, False if override isn't added, true if added                    | Boolean | True              |
@@ -94,3 +98,29 @@ these are specific overrides that will replace the defalt values
 | flipy    | Sets if the Y axis of the texture should be flipped                                           | Boolean | False             |
 | path     | Sets the path for the specific texture                                                        | String  | Default Set Value |
 
+##### Icon Overrides
+
+these are override options that can be used in icon overrides
+
+| Override         | Description                                                                                   | Type    | Default           |
+|------------------|-----------------------------------------------------------------------------------------------|---------|-------------------|
+| enable           | Turns on or off the override, False if override isn't added, true if added                    | Boolean | True              |
+| rotation         | Sets the default rotation in degrees for the override, ifset, the default will be overwritten | Number  | Default Set Value |
+| flipx            | Sets if the X axis of the texture should be flipped                                           | Boolean | False             |
+| flipy            | Sets if the Y axis of the texture should be flipped                                           | Boolean | False             |
+| path             | Sets the path for the specific texture                                                        | String  | Default Set Value |
+| use_default_icon | Sets the icon to use the overrides texture                                                    | Boolean | False             |
+
+##### Arrow Overrides
+
+these are override options that can be used in arrow overrides for progress bars
+
+| Override               | Description                                                                                   | Type    | Default           |
+|------------------------|-----------------------------------------------------------------------------------------------|---------|-------------------|
+| enable                 | Turns on or off the override, False if override isn't added, true if added                    | Boolean | True              |
+| rotation               | Sets the default rotation in degrees for the override, ifset, the default will be overwritten | Number  | Default Set Value |
+| flipx                  | Sets if the X axis of the texture should be flipped                                           | Boolean | False             |
+| flipy                  | Sets if the Y axis of the texture should be flipped                                           | Boolean | False             |
+| texture_progress_empty | Sets the path for the texture used for empty progress                                         | String  | Default Set Value |
+| texture_progress_full  | Sets the path for the texture used for full progress                                          | String  | Default Set Value |
+| use_default_icon       | Sets the icon to use the overrides texture                                                    | Boolean | False             |
