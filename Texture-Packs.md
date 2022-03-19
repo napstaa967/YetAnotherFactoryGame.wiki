@@ -116,7 +116,6 @@ these are override options that can be used in normal overrides
 | flipx           | Sets if the X axis of the texture should be flipped                                           | Boolean | False             |
 | flipy           | Sets if the Y axis of the texture should be flipped                                           | Boolean | False             |
 | path            | Sets the path for the specific texture                                                        | String  | Default Set Value |
-| use_default_rot | Sets the instance's rotation to be the same as the overrides                                  | Boolean | False             |
 | auto_rotate     | Sets the instance to rotate automatically                                                     | Boolean | False             |
 
 ##### Icon Overrides
