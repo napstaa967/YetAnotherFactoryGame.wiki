@@ -109,13 +109,15 @@ these are specific overrides that will replace the defalt values
 
 these are override options that can be used in normal overrides
 
-| Override | Description                                                                                   | Type    | Default           |
-|----------|-----------------------------------------------------------------------------------------------|---------|-------------------|
-| enable   | Turns on or off the override, False if override isn't added, true if added                    | Boolean | True              |
-| rotation | Sets the default rotation in degrees for the override, ifset, the default will be overwritten | Number  | Default Set Value |
-| flipx    | Sets if the X axis of the texture should be flipped                                           | Boolean | False             |
-| flipy    | Sets if the Y axis of the texture should be flipped                                           | Boolean | False             |
-| path     | Sets the path for the specific texture                                                        | String  | Default Set Value |
+| Override        | Description                                                                                   | Type    | Default           |
+|-----------------|-----------------------------------------------------------------------------------------------|---------|-------------------|
+| enable          | Turns on or off the override, False if override isn't added, true if added                    | Boolean | True              |
+| rotation        | Sets the default rotation in degrees for the override, ifset, the default will be overwritten | Number  | Default Set Value |
+| flipx           | Sets if the X axis of the texture should be flipped                                           | Boolean | False             |
+| flipy           | Sets if the Y axis of the texture should be flipped                                           | Boolean | False             |
+| path            | Sets the path for the specific texture                                                        | String  | Default Set Value |
+| use_default_rot | Sets the instance's rotation to be the same as the overrides                                  | Boolean | False             |
+| auto_rotate     | Sets the instance to rotate automatically                                                     | Boolean | False             |
 
 ##### Icon Overrides
 
@@ -143,4 +145,5 @@ these are override options that can be used in arrow overrides for progress bars
 | texture_progress_empty | Sets the path for the texture used for empty progress                                         | String  | Default Set Value |
 | texture_progress_full  | Sets the path for the texture used for full progress                                          | String  | Default Set Value |
 | use_default_icon       | Sets the arrow to use the overrides texture                                                   | Boolean | False             |
-| use_default_rot        | Sets the arrow to use the overrides rotation                                                  | Boolean | False             |
+| use_default_rot        | Sets the arrow's rotation to be the same as the overrides                                     | Boolean | False             |
+| auto_rotate            | Sets the arrow to rotate automatically                                                        | Boolean | False             |
