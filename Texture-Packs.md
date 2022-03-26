@@ -14,11 +14,12 @@ Pre -0.4:
 3. drop the textures folder inside it
 
 Post -0.4:
+
 1. copy the texture pack's folder into the YAFG folder
 2. load the folder from the game (load the folder where the textures folder is inside of, not the textures folder)
 
 ### List of texture packs
-* [Ettuce (for 2022.03.14)](https://github.com/napstaa967/YetAnotherFactoryGame/files/8250514/Ettuce.zip) ([Ettucing](https://twitter.com/ettucin))
+* [Standard (0.-1)](https://github.com/napstaa967/YetAnotherFactoryGame/files/8354620/RenStandard.zip) By ([Ettucing](https://twitter.com/ettucing))
 
 # Making Texture Packs
 making texture packs is simple, since all you need to do is modify textures
