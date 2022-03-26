@@ -30,27 +30,26 @@ this is still under development, plan is to release in v 0.1.0
 
 Texture Overrides allow you to change the behavior of how textures behave (ex, rotate icons instead of using different textures)
 
-overrides are loaded in order
+overrides are loaded in order of adition
 
 ### Adding Overrides
 
+overrides can be added by modifying the associated texture_overrides.json file
+
 #### Defaults
 
-these overrides are the set default values, if a value isn't added in the overrides, it'll use these
+these are the default values to use as a fallback incase the other overrides don't use them
 
-| Override                  | Description                                                                                                  | Type   | Default                     |
-|---------------------------|--------------------------------------------------------------------------------------------------------------|--------|-----------------------------|
-| default_texture           | Sets the path for the default texture                                                                        | String | "textures/misc/missing.png" |
-| default_texture_rotation  | Sets the default rotation in degrees for the override                                                        | Number | 0                           |
-| default_texture_direction | Sets the default direction for the used base texture, if set, the texture will auto rotate, ignores rotation | String | "none"                      |
+| Override                  | Description                                                        | Type    | Default                     |
+|---------------------------|--------------------------------------------------------------------|---------|-----------------------------|
+| default_texture           | Sets the path for the default texture                              | String  | "textures/misc/missing.png" |
+| default_texture_rotation  | Sets the default rotation in degrees for the override              | Number  | 0                           |
+| default_texture_direction | Sets the default direction for the used base texture when rotating | String  | "none"                      |
+| auto_rotate               | Sets if the texture should rotate                                  | Boolean | False                       |
 
-#### Overrides
+#### Normal Overrides
 
-custom overrides can be added for custom conveyors
-
-##### Normal Overrides
-
-overrides used for a normal instance
+overrides used for the instance once placed in the board
 use "overrides: {}"
 
 | Name       | Description                                            |
@@ -63,43 +62,20 @@ use "overrides: {}"
 | up         | Overrides properties if the direction is up            |
 | down       | Overrides properties if the direction is down          |
 
-##### Icon Overrides
+#### Icon Overrides
 
 overrides used for an icon
 use "icon_overrides: {}"
 
-| Setting         | Description                                            |
-|-----------------|--------------------------------------------------------|
-| use_normal_tex  | Sets if the normal texture should be used instead      |
-
-| Name            | Description                                            |
-|-----------------|--------------------------------------------------------|
-| all             | Overrides properties without conditions                |
-| leftright       | Overrides properties if the direction is left or right |
-| updown          | Overrides properties if the direction is up or down    |
-| left            | Overrides properties if the direction is left          |
-| right           | Overrides properties if the direction is right         |
-| up              | Overrides properties if the direction is up            |
-| down            | Overrides properties if the direction is down          |
-
-##### Arrow Overrides
-
-overrides used for an arrow in progress bars
-use "icon_overrides: {}"
-
-| Setting         | Description                                            |
-|-----------------|--------------------------------------------------------|
-| use_def_as_base | Sets the empty texture as the default texture          |
-
-| Name            | Description                                            |
-|-----------------|--------------------------------------------------------|
-| all             | Overrides properties without conditions                |
-| leftright       | Overrides properties if the direction is left or right |
-| updown          | Overrides properties if the direction is up or down    |
-| left            | Overrides properties if the direction is left          |
-| right           | Overrides properties if the direction is right         |
-| up              | Overrides properties if the direction is up            |
-| down            | Overrides properties if the direction is down          |
+| Name             | Description                                            |
+|------------------|--------------------------------------------------------|
+| all              | Overrides properties without conditions                |
+| leftright        | Overrides properties if the direction is left or right |
+| updown           | Overrides properties if the direction is up or down    |
+| left             | Overrides properties if the direction is left          |
+| right            | Overrides properties if the direction is right         |
+| up               | Overrides properties if the direction is up            |
+| down             | Overrides properties if the direction is down          |
 
 #### Override Options
 
@@ -130,19 +106,4 @@ these are override options that can be used in icon overrides
 | flipy            | Sets if the Y axis of the texture should be flipped                                           | Boolean | False             |
 | path             | Sets the path for the specific texture                                                        | String  | Default Set Value |
 | use_default_icon | Sets the icon to use the overrides texture                                                    | Boolean | False             |
-
-##### Arrow Overrides
-
-these are override options that can be used in arrow overrides for progress bars
-
-| Override               | Description                                                                                   | Type    | Default           |
-|------------------------|-----------------------------------------------------------------------------------------------|---------|-------------------|
-| enable                 | Turns on or off the override, False if override isn't added, true if added                    | Boolean | True              |
-| rotation               | Sets the default rotation in degrees for the override, ifset, the default will be overwritten | Number  | Default Set Value |
-| flipx                  | Sets if the X axis of the texture should be flipped                                           | Boolean | False             |
-| flipy                  | Sets if the Y axis of the texture should be flipped                                           | Boolean | False             |
-| texture_progress_empty | Sets the path for the texture used for empty progress                                         | String  | Default Set Value |
-| texture_progress_full  | Sets the path for the texture used for full progress                                          | String  | Default Set Value |
-| use_default_icon       | Sets the arrow to use the overrides texture                                                   | Boolean | False             |
-| use_default_rot        | Sets the arrow's rotation to be the same as the overrides                                     | Boolean | False             |
-| auto_rotate            | Sets the arrow to rotate automatically                                                        | Boolean | False             |
+| auto_rotate      | Sets the icon to rotate automatically                                                         | Boolean | False             |
