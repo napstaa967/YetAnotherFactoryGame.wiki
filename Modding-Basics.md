@@ -17,8 +17,6 @@ Mods will be loaded on startup and will not be reloaded until the game is restar
 
 Do not install shady mods, as i am **NOT** adding an antivirus to the game.
 
-
-
 All mods have a `manifest.json` file so that they can be loaded in on the game, if this file is missing the mod will be ignored by the loader
 
 ### Manifest Formatting
@@ -29,12 +27,12 @@ this is an example manifest for a mod
 
 ```json
 {
-	"version_min": "0.1_7",
-	"version": "0.0",
-	"name": "Mod Name",
-	"description": "long description",
-	"namespace": "mod_namespace",
-	"icon": "path_to_icon.png"
+    "version_min": "0.1_7",
+    "version": "0.0",
+    "name": "Mod Name",
+    "description": "long description",
+    "namespace": "mod_namespace",
+    "icon": "path_to_icon.png"
 }
 ```
 
@@ -48,13 +46,9 @@ manifests have special variables that you can add for added behavior
 
 all of these are optional, but can be useful to have
 
-
-
 icons will be resized to fit
 
 all mods with a `version_min` higher than the game's version will refuse to load
-
-
 
 ## Tile JSONs
 
@@ -66,11 +60,11 @@ this is an example of one
 
 ```json
 {
-	"type": "builtins:tile",
-	"id": "builtins:custom_tile",
-	"script": "./placement.gd",
-	"rscript": "./runtime.gd",
-	"categories": ["builtins:basics"]
+    "type": "builtins:tile",
+    "id": "builtins:custom_tile",
+    "script": "./placement.gd",
+    "rscript": "./runtime.gd",
+    "categories": ["builtins:basics"]
 }
 ```
 
@@ -99,35 +93,31 @@ func _init():
     # all movables have to have the enum value TILE_MOVABLE
     # all basic tile variables are initialized here instead of set on the json
     # allowing for versatile modification
-	type = TILE_MOVABLE
+    type = TILE_MOVABLE
     # this is just a default for placement, ignore it
-	placing = false
-	sell_cost = 90
-	buy_cost = 0
-	namespace = "namespace"
-	identifier = "identifier"
+    placing = false
+    sell_cost = 90
+    buy_cost = 0
+    namespace = "namespace"
+    identifier = "identifier"
     # these 2 are used for solid tiles which use the electricity mechanic
-	electrical_cost = 0
-	electrical_timer = 0
+    electrical_cost = 0
+    electrical_timer = 0
     # determines the item hitbox
-	tile_size = Vector2(64,64)
+    tile_size = Vector2(64,64)
 
 func _ready():
-	if !placing:
+    if !placing:
         # for moving the object
-		var tween = Tween.new()
-		tween.name = "MovementTween"
-		add_child(tween)
+        var tween = Tween.new()
+        tween.name = "MovementTween"
+        add_child(tween)
         # this function will setup the basic tile stuff, make sure to
         # run it after verifying placement is disabled
-		_tile_setup(self)
+        _tile_setup(self)
         # this is for updating the sprite
-		set_texture_state("default", tile_size/2, 0, 0)
+        set_texture_state("default", tile_size/2, 0, 0)
 ```
-
-
-
-
 
 | **Variable**      | **Type**          | **Default**                       | **Behavior**                                                                                                    |
 | ----------------- | ----------------- | --------------------------------- | --------------------------------------------------------------------------------------------------------------- |
@@ -142,3 +132,14 @@ func _ready():
 | tile_size         | Vector2           | (64,64)                           | defines the tile's hitbox                                                                                       |
 | _name             | String            | unknown                           | defines the name to be shown in the placement menu                                                              |
 | description       | Multi-Line String | unknown                           | defines the description to be shown in the placement menu                                                       |
+
+The Tile class also has included functions that can be used
+
+| **Function**           | **Arguments**                                                                                   | **Returns** | **Behavior**                                                                                                                                             |
+| ---------------------- | ----------------------------------------------------------------------------------------------- | ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| configure              | _data: Dictionary                                                                               | Void        | Initializes the basic values from a dictionary                                                                                                           |
+| setup_electrical       | none                                                                                            | Void        | Initializes the electrcitiy loop                                                                                                                         |
+| _electrical_add_cost   | amount: Int                                                                                     | Void        | Adds `amount` to the due cash, if amount is null, it'll add `electrical_cost` instead                                                                    |
+| _tile_setup            | node: Tile, usesanim: Bool                                                                      | Void        | Creates a base tile with the initialized values, usesanim determines whether the tile should use an animated sprite or not                               |
+| setup_animated_texture | state: String, _size: Vector2, flags: Int, interp: Int, _identifier: String, _namespace: String | Void        | Sets up a new animated texture from the specified state, this does not play the animation, and it'll overwrite any previous animation with the same name |
+| set_texture_state      | state: String, _size: Vector2, flags: Int, interp: Int, _identifier: String, _namespace: String | Void        | Sets the current tile's sprite, if nonexistant, it will create a new one                                                                                 |
