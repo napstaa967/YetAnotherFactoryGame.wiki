@@ -1,3 +1,5 @@
 Welcome to the modding section of the wiki
 
-once modding features are implemented you'll see how to use them here
+this page'll teach you how to write mods
+
+i'll eventually include basic examples on how to make basic things
