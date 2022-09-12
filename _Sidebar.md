@@ -1,4 +1,4 @@
 # Modding Tab
 
 ## **Introduction to Modding**
-- ### **[[Modding Basics]]**
+- ### **[[Modding Basics#Preparing]]**
