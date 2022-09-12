@@ -1,3 +1,0 @@
-# Modding
-
-- [[Introduction to Modding]]
